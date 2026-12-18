@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.novainclusive.issuetrail",
+      "sha256_cert_fingerprints": [
+        "F8:B0:BA:41:3E:06:3F:59:D5:28:5C:8D:63:7D:89:E5:AA:32:43:86:F1:57:B4:DA:2A:69:BA:FE:0D:8E:E5:72"
+      ]
+    }
+  }
+]
